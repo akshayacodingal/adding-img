@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            margin: 0px;
+            font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+           
+        }
+        .topnav{
+            background-color: rgb(175, 215, 253);
+             overflow: hidden;
+        }
+        .topnav a{
+            text-decoration: none;
+            color: black;
+            padding: 20px 20px;
+            text-align: center;
+            text-transform: capitalize;
+            font-size: 18px;
+            float: left;
+        }
+        .topnav a:hover{
+            color: aliceblue;
+            background-color: black;
+        }
+        .topnav a:active{
+            background-color: rebeccapurple;
+            color: aliceblue;
+        }
+        header{
+            background: linear-gradient(to right,rgb(156, 234, 234),rgb(0, 117, 80));
+            margin: 0;
+            text-align: center;
+            padding: 20px;
+        }
+        header h1{
+            font-family: Arial, Helvetica, sans-serif;
+            font-size: 40px;
+            color: rgb(21, 69, 53);
+        }
+        .slider{
+            width: 100%;
+            height:350px;
+            overflow: hidden;
+            position: relative;
+        }
+        .slides{
+            display: flex;
+            width: 300%;
+            height: 100%;
+            transition: 0.5s ease-in-out;
+        }
+        .slides img{
+            height: 350px;
+            width: 100%;
+            object-fit: cover;
+        }
+        .btn{
+            position: absolute;
+            top: 50%;
+            transform: translateY(-50%);
+            background-color: rgb(222, 222, 189);
+            padding: 10px;
+            border: none;
+            cursor: pointer;
+            font-size: 20px;
+        }
+        #prev{left: 10px}
+        #next{right: 10px;}
+
+        .maincontent{
+            padding: 20px;
+        }
+
+        .section{
+            background-color: rgb(255, 225, 235);
+            padding: 25px;
+            border-radius: 20px;
+            margin-bottom: 20px;
+            box-shadow: 0 2px 5px rgb(49, 2, 2);
+        }
+        .section h2{
+            margin-top: 0;
+            font-family: Georgia, 'Times New Roman', Times, serif;
+        }
+        .section p{
+            line-height: 1.6;
+            color: rgb(61, 61, 61);
+        }
+        
+    </style>
+</head>
+<body>
+    <div class =" topnav">
+        <a href="#a">Home</a>
+        <a href="#a">Manadala</a>
+        <a href="#a">Drawing</a>
+        <a href="#a">Painting</a>
+    </div>
+
+    <header>
+        <h1>Akshaya</h1>
+        <p>My name is Akshaya, I am stydying in class 6 GIIS</p>
+        
+        
+    </header>
+    <div class="slider">
+        <div class="slides" id="slides"> 
+            <img src="https://i.ytimg.com/vi/nQqOR3gFLAM/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLCKw2yYrUkyzgV7976JSSeJvIremA" alt="">
+            <img src="https://i.ytimg.com/vi/2kJVHMAblfk/maxresdefault.jpg" alt="">
+            <img src="https://www.art-class.net/10-pictures/landscape/draw-landscape%20(13).jpg" alt="">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSGFlPbepw5j6oqa4ZS5wJWyXFLYW8FCke1Lg&s" alt="">
+            <img src="https://i.ytimg.com/vi/V_XHrtKVlcQ/maxresdefault.jpg" alt="">
+            <img src="https://cdn11.bigcommerce.com/s-x49po/images/stencil/1500x1500/products/129659/296646/handmade%2Fdownscaled%2Fh_xnb9kxph1u8_2000x2000__70552.1721033587.jpg?c=2" alt="">
+            <img src="https://5.imimg.com/data5/SELLER/Default/2020/12/GF/LJ/UO/36742241/portraits-color-painting-services-500x500.jpg" alt="">
+            <img src="https://media.skilldeer.com/550x450/55fb1a46f216a5505f6ec2951b8864e0a0bcb2ac.png" alt="">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQu5lBeeB4PViQKrPqH2G0M_b5zxpKZcBI5ig&s" alt="">
+            <img src="https://d2ma7w4w9grdob.cloudfront.net/media/67338Radiant%20Valley%20Sunrise%20Canvas%20Painting%201.jpg" alt="">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRwwi4ZGkrfH9yir-GLDLCcKcx1qC1p3pRmng&s" alt="">
+            <img src="https://htdraw.com/wp-content/uploads/2019/07/How-to-draw-a-beautiful-girl-with-Pencil.jpg" alt="">
+           
+        </div>
+        <button class="btn"  id="prev">&#10094;</button>
+        <button class="btn" id="next">&#10095;</button>
+    </div>
+    <div class="maincontent">
+        <div class="section" id="manadala">
+            <h2>  What is Mandala Art ?</h2>
+            <p>   Mandala art consists of intricate, circular designs that originated in Hindu and Buddhist traditions as symbolic
+            representations of the cosmos, a sacred space, and the journey toward enlightenment. The word "mandala" means "circle"
+            in Sanskrit, and these patterns are used for meditation, with the creation process often associated with therapeutic
+            benefits like stress reduction and increased focus. The designs are made from various materials, including colored sand,
+            paint, thread, and stone, and are found in many cultures worldwide, such as Mayan and Aztec art.</p>
+        </div>
+        <div class="section" id="drawing">
+            <h2>What is Drawing ?</h2>
+            <p>Drawing is a form of visual art that involves making marks, usually lines, on a two-dimensional surface like paper,
+            using instruments such as pencils, pens, or charcoal. It is an ancient and fundamental way to communicate ideas, express
+            creativity, and record observations, with historical roots dating back to cave paintings. Modern drawing includes
+            traditional methods like graphite and ink, as well as digital techniques using software and a stylus.</p>
+        </div>
+        <div class="section" id="painting">
+            <h2>What is Painting ?</h2>
+            <p>Painting is the practice of applying paint, pigment, color, or other mediums to a solid surface, such as a canvas, to
+            create visual art that expresses ideas and emotions. It is a two-dimensional art form that uses elements like shape,
+            line, color, and texture to convey volume, space, light, and movement. The work is created by a painter using tools like
+            brushes, and the final piece can be abstract, representational, or a combination of both.</p>
+        </div>
+        <div class="section" id="Craft">
+            <h2>About Paper Crafting</h2>
+            <p>Paper crafting is a versatile art form that involves manipulating paper to create two- and three-dimensional objects
+            through techniques like cutting, folding, gluing, and layering. Projects range from simple decorations like paper chains
+            and snowflakes to more complex creations such as origami figures, paper flowers, and quilled designs. It is a great way
+            to improve fine motor skills and focus for people of all ages.</p>
+        </div>
+    </div>
+    <script>
+        let index = 0;
+        const slides = document.getElementById("slides");
+
+        document.getElementById("next").onclick = function(){
+            index = (index+1) % 3;
+            slides.style.transform = "translateX("+ (-index* 100) + "%)";
+        }
+
+        document.getElementById("prev").onclick = function () {
+                index = (index - 1+3) % 3;
+                slides.style.transform = "translateX(" + (-index * 100) + "%)";
+            }
+    </script>
+
+    
+</body>
+</html>
